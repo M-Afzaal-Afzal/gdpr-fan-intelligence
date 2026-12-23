@@ -16,6 +16,14 @@ repo root (`gdpr-fan-intelligence/`).
 | Typecheck    | `uv run mypy app` |
 | NLP model    | `uv run python -m spacy download en_core_web_sm` |
 
+### PII evaluation
+
+| Purpose | Command |
+|---------|---------|
+| Default detector | `uv run python scripts/evaluate_pii.py` |
+| Rules only | `uv run python scripts/evaluate_pii.py --no-ner` |
+| List errors | `uv run python scripts/evaluate_pii.py --split dev --errors` |
+
 ### Database (Alembic)
 
 | Purpose            | Command |

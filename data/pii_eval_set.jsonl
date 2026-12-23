@@ -1,0 +1,114 @@
+{"id": "en-001", "language": "en", "split": "dev", "text": "Hi there, my name is {{NAME|Oliver Grant}} and I still have not received the confirmation for booking {{BOOKING_ID|BK-55210}}. Can you resend it to {{EMAIL|oliver.grant@example.com}}?"}
+{"id": "en-002", "language": "en", "split": "test", "text": "I was charged twice for order {{ORDER_ID|ORD-77120}}. Please call me on {{PHONE|+44 7700 900142}} after 5pm."}
+{"id": "en-003", "language": "en", "split": "dev", "text": "My season ticket is registered to {{NAME|Priya Nair}}, member {{MEMBER_ID|MEM-30418}}, but the app shows somebody else's seat."}
+{"id": "en-004", "language": "en", "split": "test", "text": "Please update my address to {{ADDRESS|14 Birchwood Lane}}, {{CITY|Leeds}}. I moved last month."}
+{"id": "en-005", "language": "en", "split": "dev", "text": "{{NAME|Tom}} from the ticket office was brilliant yesterday, he sorted out my refund in two minutes."}
+{"id": "en-006", "language": "en", "split": "test", "text": "Can someone answer {{SOCIAL_HANDLE|@red_wall_ben}}? He has been asking about away tickets for a week."}
+{"id": "en-007", "language": "en", "split": "dev", "text": "I bought two shirts, order number {{ORDER_ID|48291}}, and both arrived in the wrong size."}
+{"id": "en-008", "language": "en", "split": "test", "text": "My son {{NAME|Noah Whitfield}} lost his jacket near Block 7 on Saturday. If you find it, email me at {{EMAIL|k.whitfield@example.org}}."}
+{"id": "en-009", "language": "en", "split": "dev", "text": "Hello, {{NAME|Mateusz Kowalczyk}} here. I live in {{CITY|Kraków}} and want to know if you ship merchandise abroad."}
+{"id": "en-010", "language": "en", "split": "test", "text": "You can reach my wife {{NAME|Helen}} on {{PHONE|020 7946 0321}}, she made the booking."}
+{"id": "en-011", "language": "en", "split": "dev", "text": "Regards, {{NAME|Daniel Osei}}"}
+{"id": "en-012", "language": "en", "split": "test", "text": "this is ridiculous, i emailed you three times from {{EMAIL|jas_1987@example.net}} and nobody replies"}
+{"id": "en-013", "language": "en", "split": "dev", "text": "My booking reference is {{BOOKING_ID|TKT-901233}} and I need to change the name on the second ticket to {{NAME|Fatima Zahra El Idrissi}}."}
+{"id": "en-014", "language": "en", "split": "test", "text": "I am {{NAME|afzal khan}} and my membership {{MEMBER_ID|FAN-20931}} expired even though I paid."}
+{"id": "en-015", "language": "en", "split": "dev", "text": "We travelled all the way from {{CITY|Bristol}} and the turnstile rejected our tickets."}
+{"id": "en-016", "language": "en", "split": "test", "text": "Send the replacement card to {{ADDRESS|Flat 3, 22 Harbour Road}}, {{CITY|Brighton}} please."}
+{"id": "en-017", "language": "en", "split": "dev", "text": "{{NAME|Chloe Martin}} and {{NAME|James Okafor}} were both refused entry although they had valid tickets."}
+{"id": "en-018", "language": "en", "split": "test", "text": "Could you delete my account? The login is {{EMAIL|first.last+club@example.co.uk}}."}
+{"id": "en-019", "language": "en", "split": "dev", "text": "I tagged you from {{SOCIAL_HANDLE|@matchday.maria}} but got no reply about the lost phone."}
+{"id": "en-020", "language": "en", "split": "test", "text": "Call {{PHONE|(555) 555-0142}} if the wheelchair space becomes available."}
+{"id": "en-021", "language": "en", "split": "dev", "text": "I'm {{NAME|Siobhán O'Reilly}}, I need two seats together for the next home match."}
+{"id": "en-022", "language": "en", "split": "test", "text": "My member number is {{MEMBER_ID|73829104}}, please check why the discount was not applied."}
+{"id": "en-023", "language": "en", "split": "dev", "text": "The steward, I think his name was {{NAME|Marcus}}, was very rude to my father."}
+{"id": "en-024", "language": "en", "split": "test", "text": "Shipping went to my old flat in {{CITY|Hamburg}} instead of {{CITY|Lisbon}}, where I live now."}
+{"id": "en-025", "language": "en", "split": "dev", "text": "Order {{ORDER_ID|SHOP-66710}} has not shipped. {{NAME|Yuki Tanaka}}, {{PHONE|+81 90 5550 0133}}."}
+{"id": "en-026", "language": "en", "split": "test", "text": "Dear support team, I would like to transfer ticket {{BOOKING_ID|BOOKING-40087}} to my colleague {{NAME|Ahmed Farouk}} because I am ill."}
+{"id": "en-027", "language": "en", "split": "dev", "text": "hey its {{NAME|jenny}} again, still no answer about the refund??"}
+{"id": "en-028", "language": "en", "split": "test", "text": "My daughter's kids club membership is under {{NAME|Amelia Brandt}}, id {{MEMBER_ID|MEMBER_55102}}."}
+{"id": "en-029", "language": "en", "split": "dev", "text": "I live at {{ADDRESS|Lindenallee 8}} in {{CITY|Potsdam}} and the parcel service cannot find a pickup point nearby."}
+{"id": "en-030", "language": "en", "split": "test", "text": "Whoever runs the account, please message {{SOCIAL_HANDLE|@northstand_lou}}, she took the photo you reposted."}
+{"id": "en-031", "language": "en", "split": "dev", "text": "The queue at Gate F was endless and we missed the first ten minutes."}
+{"id": "en-032", "language": "en", "split": "test", "text": "Great atmosphere in the South Stand, the choreography on Match Day 9 was unreal."}
+{"id": "en-033", "language": "en", "split": "dev", "text": "Why does a beer cost 6 euros and a pretzel 5? Prices went up again."}
+{"id": "en-034", "language": "en", "split": "test", "text": "The app crashes every time I open the ticket wallet on Android 15."}
+{"id": "en-035", "language": "en", "split": "dev", "text": "We won 3-1 and the second half was the best football I have seen in years."}
+{"id": "en-036", "language": "en", "split": "test", "text": "Is the family area in Block 22 open for the friendly on 14 August 2026?"}
+{"id": "en-037", "language": "en", "split": "dev", "text": "I am so disappointed with the new kit, the fabric feels cheap."}
+{"id": "en-038", "language": "en", "split": "test", "text": "The Dortmund match was moved to Sunday 17:30, will tickets stay valid?"}
+{"id": "en-039", "language": "en", "split": "dev", "text": "Parking lot P3 was full by 13:15 and nobody told us where to go."}
+{"id": "en-040", "language": "en", "split": "test", "text": "This is getting worse every season. Bring back the standing area."}
+{"id": "en-041", "language": "en", "split": "dev", "text": "I want tickets to be cheaper for students, 45 euros is too much."}
+{"id": "en-042", "language": "en", "split": "test", "text": "Row 14, seat 212 has a broken backrest. Please repair it before the next game."}
+{"id": "en-043", "language": "en", "split": "dev", "text": "Champions League tickets sold out in 4 minutes. Was that bots?"}
+{"id": "en-044", "language": "en", "split": "test", "text": "I am from the supporters club and we need 30 seats in one block."}
+{"id": "en-045", "language": "en", "split": "dev", "text": "The Museum tour was fun, but the audio guide stopped working halfway."}
+{"id": "en-046", "language": "en", "split": "test", "text": "I'm done with this club shop, three weeks and no reply."}
+{"id": "de-001", "language": "de", "split": "dev", "text": "Hallo, mein Name ist {{NAME|Katharina Vogt}} und meine Buchung {{BOOKING_ID|BK-61843}} wurde nicht bestätigt."}
+{"id": "de-002", "language": "de", "split": "test", "text": "Guten Tag, ich habe die Bestellung {{ORDER_ID|BEST-20984}} vor drei Wochen aufgegeben und noch nichts erhalten. Meine E-Mail ist {{EMAIL|jonas.brandt@example.de}}."}
+{"id": "de-003", "language": "de", "split": "dev", "text": "Bitte rufen Sie mich unter {{PHONE|0171 3920055}} zurück, es geht um meine Dauerkarte."}
+{"id": "de-004", "language": "de", "split": "test", "text": "Ich wohne in der {{ADDRESS|Goethestraße 27}} in {{CITY|Ulm}} und möchte meine Adresse ändern."}
+{"id": "de-005", "language": "de", "split": "dev", "text": "Mein Sohn {{NAME|Emil}} hat am Samstag im Block 12 seine Mütze verloren."}
+{"id": "de-006", "language": "de", "split": "test", "text": "Mit freundlichen Grüßen, {{NAME|Jürgen Schäfer}}"}
+{"id": "de-007", "language": "de", "split": "dev", "text": "Meine Mitgliedsnummer lautet {{MEMBER_ID|MITGLIED-40772}}, trotzdem wird mir der Rabatt nicht angezeigt."}
+{"id": "de-008", "language": "de", "split": "test", "text": "Frau {{NAME|Yılmaz}} vom Fanservice war sehr freundlich und hat mir sofort geholfen."}
+{"id": "de-009", "language": "de", "split": "dev", "text": "Die Karte ist auf {{NAME|Stefan Hoffmann}} ausgestellt, bitte auf {{NAME|Miriam Hoffmann}} umschreiben."}
+{"id": "de-010", "language": "de", "split": "test", "text": "Können Sie das Trikot an die {{ADDRESS|Am Alten Markt 5}} in {{CITY|Potsdam}} schicken?"}
+{"id": "de-011", "language": "de", "split": "dev", "text": "Meine Bestellnummer ist {{ORDER_ID|59120}} und das Paket ist beschädigt angekommen."}
+{"id": "de-012", "language": "de", "split": "test", "text": "ich bin {{NAME|mehmet}} und komme seit 20 Jahren ins Stadion, so etwas habe ich noch nie erlebt"}
+{"id": "de-013", "language": "de", "split": "dev", "text": "Sie erreichen mich unter {{PHONE|030 23125 014}} oder per Mail an {{EMAIL|h.lehmann@example.org}}."}
+{"id": "de-014", "language": "de", "split": "test", "text": "Wir sind extra aus {{CITY|Bremen}} angereist und standen eine Stunde vor dem Tor."}
+{"id": "de-015", "language": "de", "split": "dev", "text": "Bitte schickt den Gutschein an {{NAME|Lena Krüger}}, {{ADDRESS|Bahnhofstr. 3}}, {{CITY|Göttingen}}."}
+{"id": "de-016", "language": "de", "split": "test", "text": "Unter {{SOCIAL_HANDLE|@kurve_nico}} habe ich euch schon zweimal geschrieben, keine Antwort."}
+{"id": "de-017", "language": "de", "split": "dev", "text": "Mein Name: Dr. {{NAME|Anneliese Baumgartner}}. Ich bitte um Rückerstattung für Ticket {{BOOKING_ID|TKT-330218}}."}
+{"id": "de-018", "language": "de", "split": "test", "text": "Ich heiße {{NAME|Tobias Reuter}} und möchte meine Mitgliedschaft kündigen."}
+{"id": "de-019", "language": "de", "split": "dev", "text": "Unsere Nachbarin {{NAME|Gisela}} aus {{CITY|Kassel}} sucht noch eine Karte für das Pokalspiel."}
+{"id": "de-020", "language": "de", "split": "test", "text": "Telefon: {{PHONE|+49 (0)89 99998-123}}, bitte nur vormittags anrufen."}
+{"id": "de-021", "language": "de", "split": "dev", "text": "Die Rechnung ging an {{EMAIL|buchhaltung.meier@example.com}}, bitte künftig an mich."}
+{"id": "de-022", "language": "de", "split": "test", "text": "Hallo Team, hier ist {{NAME|Paulina Wójcik}}. Ich brauche einen Rollstuhlplatz für zwei Spiele."}
+{"id": "de-023", "language": "de", "split": "dev", "text": "Meine Buchungsnummer {{BOOKING_ID|884213}} wird am Einlass nicht erkannt."}
+{"id": "de-024", "language": "de", "split": "test", "text": "Mein Bruder wohnt am {{ADDRESS|Kaiserring 41}} in {{CITY|Mannheim}}, kann er die Karten dort abholen?"}
+{"id": "de-025", "language": "de", "split": "dev", "text": "{{NAME|Ali Demir}} und ich wollten Karten in Block 9 kaufen, aber die Seite ist abgestürzt."}
+{"id": "de-026", "language": "de", "split": "test", "text": "Lieferadresse bitte ändern: {{ADDRESS|Hinter der Mühle 2}}, {{CITY|Regensburg}}."}
+{"id": "de-027", "language": "de", "split": "dev", "text": "Danke an Herrn {{NAME|Lindner}} an der Kasse, der uns die Kinderkarten umgetauscht hat!"}
+{"id": "de-028", "language": "de", "split": "test", "text": "Grüße aus {{CITY|Wien}}, wann kommt der neue Schal wieder in den Shop?"}
+{"id": "de-029", "language": "de", "split": "dev", "text": "Ich habe vom Konto {{SOCIAL_HANDLE|@sv_oma_erna}} eine Nachricht mit falschen Ticketpreisen bekommen, ist das echt?"}
+{"id": "de-030", "language": "de", "split": "test", "text": "Meine Handynummer hat sich geändert: {{PHONE|0176/04069012}}."}
+{"id": "de-031", "language": "de", "split": "dev", "text": "Die Schlange am Eingang Nord war viel zu lang, wir haben das 1:0 verpasst."}
+{"id": "de-032", "language": "de", "split": "test", "text": "Warum kostet die Bratwurst jetzt 5,50 Euro?"}
+{"id": "de-033", "language": "de", "split": "dev", "text": "Der Platz war in einem schlechten Zustand, das Spiel hat darunter gelitten."}
+{"id": "de-034", "language": "de", "split": "test", "text": "Tolle Stimmung im Block 13, danke an alle, die die Choreo vorbereitet haben."}
+{"id": "de-035", "language": "de", "split": "dev", "text": "Die App stürzt beim Öffnen der Tickets immer ab."}
+{"id": "de-036", "language": "de", "split": "test", "text": "Ich bin sehr enttäuscht vom Kundenservice, seit zwei Wochen keine Antwort."}
+{"id": "de-037", "language": "de", "split": "dev", "text": "Wann beginnt der Vorverkauf für den 24. Spieltag?"}
+{"id": "de-038", "language": "de", "split": "test", "text": "Das Hamburg derby war ein Erlebnis, gerne wieder am Samstagabend."}
+{"id": "de-039", "language": "de", "split": "dev", "text": "Auf dem Weg zum Stadion gibt es keine Schilder für Radfahrer."}
+{"id": "de-040", "language": "de", "split": "test", "text": "Reihe 8, Platz 14: Der Sitz ist kaputt und nass."}
+{"id": "de-041", "language": "de", "split": "dev", "text": "Ich bin Vegetarier und finde im ganzen Stadion kaum etwas zu essen."}
+{"id": "de-042", "language": "de", "split": "test", "text": "Gibt es am 12.09.2026 eine Stadionführung um 11:30 Uhr?"}
+{"id": "de-043", "language": "de", "split": "dev", "text": "Das neue Trikot gefällt mir überhaupt nicht, viel zu teuer."}
+{"id": "de-044", "language": "de", "split": "test", "text": "Bayern hat verdient gewonnen, aber der Schiedsrichter war schwach."}
+{"id": "mixed-001", "language": "mixed", "split": "dev", "text": "Hi, ich bin {{NAME|Nadine Köhler}} and my booking {{BOOKING_ID|BK-70315}} ist verschwunden, please help."}
+{"id": "mixed-002", "language": "mixed", "split": "test", "text": "Mein refund für {{ORDER_ID|ORDER-81126}} ist still pending, you can reach me at {{EMAIL|n.sommer@example.de}}."}
+{"id": "mixed-003", "language": "mixed", "split": "dev", "text": "Hello, I live in der {{ADDRESS|Schillerstraße 19}} in {{CITY|Heidelberg}}, liefert ihr dahin?"}
+{"id": "mixed-004", "language": "mixed", "split": "test", "text": "Could you call Herr {{NAME|Petersen}} unter {{PHONE|040 66969 217}}? Er hat unsere Gruppenkarten."}
+{"id": "mixed-005", "language": "mixed", "split": "dev", "text": "My member ID ist {{MEMBER_ID|MEM_92014}} aber der login geht nicht."}
+{"id": "mixed-006", "language": "mixed", "split": "test", "text": "Hey {{SOCIAL_HANDLE|@fanshop_julia}}, danke für den quick support gestern!"}
+{"id": "mixed-007", "language": "mixed", "split": "dev", "text": "Ich komme aus {{CITY|Zürich}} and I need an invoice for my company."}
+{"id": "mixed-008", "language": "mixed", "split": "test", "text": "My friend {{NAME|Luca Moretti}} hat zwei Tickets zu viel, can he resell them offiziell?"}
+{"id": "mixed-009", "language": "mixed", "split": "dev", "text": "{{NAME|Aylin}} hat gesagt I should write to you wegen der Dauerkarte."}
+{"id": "mixed-010", "language": "mixed", "split": "test", "text": "Bitte cancel booking {{BOOKING_ID|BOOK-12077}} und schickt eine confirmation an {{EMAIL|t_wagner77@example.net}}."}
+{"id": "mixed-011", "language": "mixed", "split": "dev", "text": "Customer number {{MEMBER_ID|K-203948}}, ich warte seit Montag on an answer."}
+{"id": "mixed-012", "language": "mixed", "split": "test", "text": "Danke and best regards, {{NAME|Sven Albrecht}}, {{CITY|Rostock}}"}
+{"id": "mixed-013", "language": "mixed", "split": "dev", "text": "This is {{NAME|Leonie}}, ich habe gestern im Fanshop meine Karte liegen lassen."}
+{"id": "mixed-014", "language": "mixed", "split": "test", "text": "Mein neuer Wohnort ist {{CITY|Tübingen}}, please update my profile."}
+{"id": "mixed-015", "language": "mixed", "split": "dev", "text": "Send it to {{NAME|Bilal Hussain}}, {{ADDRESS|Mozartplatz 6}}, {{CITY|Augsburg}}, danke!"}
+{"id": "mixed-016", "language": "mixed", "split": "test", "text": "WhatsApp mich unter {{PHONE|+49 152 28817386}}, faster than email."}
+{"id": "mixed-017", "language": "mixed", "split": "dev", "text": "Der entrance at Gate B war total chaotic, no signs anywhere."}
+{"id": "mixed-018", "language": "mixed", "split": "test", "text": "The new Trikot sieht super aus, love the retro design."}
+{"id": "mixed-019", "language": "mixed", "split": "dev", "text": "Warum is the app so slow am Spieltag?"}
+{"id": "mixed-020", "language": "mixed", "split": "test", "text": "Match Day 3 war amazing, die Stimmung in the North Stand was crazy."}
+{"id": "mixed-021", "language": "mixed", "split": "dev", "text": "Ich bin really happy mit dem neuen ticket system."}
+{"id": "mixed-022", "language": "mixed", "split": "test", "text": "Are there vegan options im Block 5?"}
+{"id": "mixed-023", "language": "mixed", "split": "dev", "text": "Der livestream was lagging die ganze zweite Halbzeit."}
+{"id": "mixed-024", "language": "mixed", "split": "test", "text": "Is das Pokal game on 28 October schon ausverkauft?"}

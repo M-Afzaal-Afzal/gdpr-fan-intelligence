@@ -7,7 +7,7 @@
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white)
 ![Next.js](https://img.shields.io/badge/Next.js-15-000000?logo=nextdotjs&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-16-4169E1?logo=postgresql&logoColor=white)
-![Tests](https://img.shields.io/badge/tests-77%20passing-2ea44f)
+![Tests](https://img.shields.io/badge/tests-84%20passing-2ea44f)
 
 Built for the **Raumdeuter AI Hackathon (2026)** challenge. · **[Live demo](https://fan-pulse-guard.vercel.app)** · [Pitch deck (PDF)](pitch/Raumdeuter-Pitch.pdf) · [Product requirements](docs/PRD.md)
 
@@ -134,12 +134,28 @@ Full reference: [`docs/api.md`](docs/api.md) · Architecture: [`docs/architectur
 Sample inputs (English, German and mixed) are in [`data/sample_messages.jsonl`](data/sample_messages.jsonl).
 All names and contact details in them are fictional.
 
+## Evaluation
+
+PII detection is measured on 114 labelled synthetic messages (English, German, mixed):
+
+| Detector | Precision | Recall | Values leaked |
+|---|---|---|---|
+| Rules only | 90.2% | 48.2% | 54.4% |
+| Rules + Presidio NER (default) | 50.6% | 76.3% | 17.5% |
+
+German is the weak spot, because the NER model is English only. Method, limits and full results:
+[`docs/evaluation`](docs/evaluation/README.md).
+
+```bash
+cd backend && uv run python scripts/evaluate_pii.py
+```
+
 ## Tests & quality
 
 ```bash
 # Backend
 cd backend
-uv run pytest                 # 77 tests, including the PII leak tests
+uv run pytest                 # 84 tests, including the PII leak tests
 uv run ruff check . && uv run mypy app
 
 # Frontend
@@ -154,7 +170,7 @@ gdpr-fan-intelligence/
 ├── backend/          FastAPI service
 │   └── app/services/ pii_detector → anonymizer → safety_gate → llm_service → output_validator
 ├── frontend/         Next.js 15 + Tailwind v4 + shadcn-style UI
-├── data/             sample_messages.jsonl
+├── data/             sample_messages.jsonl, pii_eval_set.jsonl
 ├── docs/             architecture, API, PRD, decisions, AI handoff docs
 ├── pitch/            hackathon pitch deck (PDF/PPTX) + generator script
 └── docker-compose.yml
@@ -169,9 +185,9 @@ and [`docs/DECISIONS.md`](docs/DECISIONS.md) record where work stands and why.
 
 ## Roadmap
 
-- Dataset evaluation harness (precision/recall/F1, PII leakage rate)
 - Batch CSV upload reusing the single-message pipeline
-- Stronger German NER (`de_core_news` spaCy model)
+- Stronger German NER (`de_core_news` spaCy model), measured against the evaluation set
+- A second PII check that does not reuse the first detector
 - AuthN/AuthZ, rate limiting and an audit-log dashboard for production
 
 ## License

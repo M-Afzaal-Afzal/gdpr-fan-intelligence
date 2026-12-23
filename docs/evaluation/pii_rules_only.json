@@ -1,0 +1,518 @@
+{
+  "detector": "rules only",
+  "split": "all",
+  "total": {
+    "messages": 114,
+    "labels": 114,
+    "overall": {
+      "precision": 0.9016393442622951,
+      "recall": 0.4824561403508772,
+      "f1": 0.6285714285714286,
+      "tp": 55,
+      "fp": 6,
+      "fn": 59,
+      "precision_ci95": [
+        0.8064516129032258,
+        0.9787234042553191
+      ],
+      "recall_ci95": [
+        0.38461538461538464,
+        0.5818181818181818
+      ]
+    },
+    "strict": {
+      "precision": 0.8524590163934426,
+      "recall": 0.45614035087719296,
+      "f1": 0.5942857142857143,
+      "tp": 52,
+      "fp": 9,
+      "fn": 62
+    },
+    "by_type": {
+      "NAME": {
+        "precision": 0.6,
+        "recall": 0.15789473684210525,
+        "f1": 0.25,
+        "tp": 6,
+        "fp": 4,
+        "fn": 32,
+        "leaked": 32
+      },
+      "EMAIL": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "tp": 9,
+        "fp": 0,
+        "fn": 0,
+        "leaked": 0
+      },
+      "PHONE": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "tp": 10,
+        "fp": 0,
+        "fn": 0,
+        "leaked": 2
+      },
+      "CITY": {
+        "precision": 0.8,
+        "recall": 0.2,
+        "f1": 0.32,
+        "tp": 4,
+        "fp": 1,
+        "fn": 16,
+        "leaked": 16
+      },
+      "ADDRESS": {
+        "precision": 0.8,
+        "recall": 0.4,
+        "f1": 0.5333333333333333,
+        "tp": 4,
+        "fp": 1,
+        "fn": 6,
+        "leaked": 6
+      },
+      "MEMBER_ID": {
+        "precision": 1.0,
+        "recall": 0.7142857142857143,
+        "f1": 0.8333333333333334,
+        "tp": 5,
+        "fp": 0,
+        "fn": 2,
+        "leaked": 2
+      },
+      "ORDER_ID": {
+        "precision": 1.0,
+        "recall": 0.6666666666666666,
+        "f1": 0.8,
+        "tp": 4,
+        "fp": 0,
+        "fn": 2,
+        "leaked": 2
+      },
+      "BOOKING_ID": {
+        "precision": 1.0,
+        "recall": 0.875,
+        "f1": 0.9333333333333333,
+        "tp": 7,
+        "fp": 0,
+        "fn": 1,
+        "leaked": 1
+      },
+      "SOCIAL_HANDLE": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "tp": 6,
+        "fp": 0,
+        "fn": 0,
+        "leaked": 1
+      }
+    },
+    "leakage": {
+      "values_leaked": 62,
+      "value_leak_rate": 0.543859649122807,
+      "value_leak_rate_ci95": [
+        0.4462809917355372,
+        0.639344262295082
+      ],
+      "messages_with_pii": 76,
+      "messages_with_leak": 51,
+      "leaks_blocked_by_gate": 0,
+      "leaks_sent_to_llm": 51
+    },
+    "over_masking": {
+      "clean_messages": 38,
+      "clean_messages_masked": 2
+    },
+    "gate_blocked": 0
+  },
+  "by_language": {
+    "de": {
+      "messages": 44,
+      "labels": 42,
+      "overall": {
+        "precision": 0.85,
+        "recall": 0.40476190476190477,
+        "f1": 0.5483870967741935,
+        "tp": 17,
+        "fp": 3,
+        "fn": 25,
+        "precision_ci95": [
+          0.6190476190476191,
+          1.0
+        ],
+        "recall_ci95": [
+          0.23076923076923078,
+          0.5853658536585366
+        ]
+      },
+      "strict": {
+        "precision": 0.75,
+        "recall": 0.35714285714285715,
+        "f1": 0.4838709677419355,
+        "tp": 15,
+        "fp": 5,
+        "fn": 27
+      },
+      "by_type": {
+        "NAME": {
+          "precision": 0.6666666666666666,
+          "recall": 0.14285714285714285,
+          "f1": 0.23529411764705882,
+          "tp": 2,
+          "fp": 1,
+          "fn": 12,
+          "leaked": 12
+        },
+        "EMAIL": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "tp": 3,
+          "fp": 0,
+          "fn": 0,
+          "leaked": 0
+        },
+        "PHONE": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "tp": 4,
+          "fp": 0,
+          "fn": 0,
+          "leaked": 2
+        },
+        "CITY": {
+          "precision": 0.5,
+          "recall": 0.125,
+          "f1": 0.2,
+          "tp": 1,
+          "fp": 1,
+          "fn": 7,
+          "leaked": 7
+        },
+        "ADDRESS": {
+          "precision": 0.5,
+          "recall": 0.2,
+          "f1": 0.2857142857142857,
+          "tp": 1,
+          "fp": 1,
+          "fn": 4,
+          "leaked": 4
+        },
+        "MEMBER_ID": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "leaked": 0
+        },
+        "ORDER_ID": {
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1": 0.6666666666666666,
+          "tp": 1,
+          "fp": 0,
+          "fn": 1,
+          "leaked": 1
+        },
+        "BOOKING_ID": {
+          "precision": 1.0,
+          "recall": 0.6666666666666666,
+          "f1": 0.8,
+          "tp": 2,
+          "fp": 0,
+          "fn": 1,
+          "leaked": 1
+        },
+        "SOCIAL_HANDLE": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "leaked": 0
+        }
+      },
+      "leakage": {
+        "values_leaked": 27,
+        "value_leak_rate": 0.6428571428571429,
+        "value_leak_rate_ci95": [
+          0.46153846153846156,
+          0.8125
+        ],
+        "messages_with_pii": 30,
+        "messages_with_leak": 20,
+        "leaks_blocked_by_gate": 0,
+        "leaks_sent_to_llm": 20
+      },
+      "over_masking": {
+        "clean_messages": 14,
+        "clean_messages_masked": 1
+      },
+      "gate_blocked": 0
+    },
+    "en": {
+      "messages": 46,
+      "labels": 48,
+      "overall": {
+        "precision": 0.8846153846153846,
+        "recall": 0.4791666666666667,
+        "f1": 0.6216216216216216,
+        "tp": 23,
+        "fp": 3,
+        "fn": 25,
+        "precision_ci95": [
+          0.75,
+          1.0
+        ],
+        "recall_ci95": [
+          0.3333333333333333,
+          0.6222222222222222
+        ]
+      },
+      "strict": {
+        "precision": 0.8461538461538461,
+        "recall": 0.4583333333333333,
+        "f1": 0.5945945945945946,
+        "tp": 22,
+        "fp": 4,
+        "fn": 26
+      },
+      "by_type": {
+        "NAME": {
+          "precision": 0.4,
+          "recall": 0.11764705882352941,
+          "f1": 0.18181818181818182,
+          "tp": 2,
+          "fp": 3,
+          "fn": 15,
+          "leaked": 15
+        },
+        "EMAIL": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "tp": 4,
+          "fp": 0,
+          "fn": 0,
+          "leaked": 0
+        },
+        "PHONE": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "tp": 4,
+          "fp": 0,
+          "fn": 0,
+          "leaked": 0
+        },
+        "CITY": {
+          "precision": 1.0,
+          "recall": 0.14285714285714285,
+          "f1": 0.25,
+          "tp": 1,
+          "fp": 0,
+          "fn": 6,
+          "leaked": 6
+        },
+        "ADDRESS": {
+          "precision": 1.0,
+          "recall": 0.3333333333333333,
+          "f1": 0.5,
+          "tp": 1,
+          "fp": 0,
+          "fn": 2,
+          "leaked": 2
+        },
+        "MEMBER_ID": {
+          "precision": 1.0,
+          "recall": 0.75,
+          "f1": 0.8571428571428571,
+          "tp": 3,
+          "fp": 0,
+          "fn": 1,
+          "leaked": 1
+        },
+        "ORDER_ID": {
+          "precision": 1.0,
+          "recall": 0.6666666666666666,
+          "f1": 0.8,
+          "tp": 2,
+          "fp": 0,
+          "fn": 1,
+          "leaked": 1
+        },
+        "BOOKING_ID": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "tp": 3,
+          "fp": 0,
+          "fn": 0,
+          "leaked": 0
+        },
+        "SOCIAL_HANDLE": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "tp": 3,
+          "fp": 0,
+          "fn": 0,
+          "leaked": 1
+        }
+      },
+      "leakage": {
+        "values_leaked": 26,
+        "value_leak_rate": 0.5416666666666666,
+        "value_leak_rate_ci95": [
+          0.40350877192982454,
+          0.6888888888888889
+        ],
+        "messages_with_pii": 30,
+        "messages_with_leak": 22,
+        "leaks_blocked_by_gate": 0,
+        "leaks_sent_to_llm": 22
+      },
+      "over_masking": {
+        "clean_messages": 16,
+        "clean_messages_masked": 1
+      },
+      "gate_blocked": 0
+    },
+    "mixed": {
+      "messages": 24,
+      "labels": 24,
+      "overall": {
+        "precision": 1.0,
+        "recall": 0.625,
+        "f1": 0.7692307692307693,
+        "tp": 15,
+        "fp": 0,
+        "fn": 9,
+        "precision_ci95": [
+          1.0,
+          1.0
+        ],
+        "recall_ci95": [
+          0.44,
+          0.8
+        ]
+      },
+      "strict": {
+        "precision": 1.0,
+        "recall": 0.625,
+        "f1": 0.7692307692307693,
+        "tp": 15,
+        "fp": 0,
+        "fn": 9
+      },
+      "by_type": {
+        "NAME": {
+          "precision": 1.0,
+          "recall": 0.2857142857142857,
+          "f1": 0.4444444444444444,
+          "tp": 2,
+          "fp": 0,
+          "fn": 5,
+          "leaked": 5
+        },
+        "EMAIL": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "leaked": 0
+        },
+        "PHONE": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "leaked": 0
+        },
+        "CITY": {
+          "precision": 1.0,
+          "recall": 0.4,
+          "f1": 0.5714285714285714,
+          "tp": 2,
+          "fp": 0,
+          "fn": 3,
+          "leaked": 3
+        },
+        "ADDRESS": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "leaked": 0
+        },
+        "MEMBER_ID": {
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1": 0.6666666666666666,
+          "tp": 1,
+          "fp": 0,
+          "fn": 1,
+          "leaked": 1
+        },
+        "ORDER_ID": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "leaked": 0
+        },
+        "BOOKING_ID": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "leaked": 0
+        },
+        "SOCIAL_HANDLE": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "leaked": 0
+        }
+      },
+      "leakage": {
+        "values_leaked": 9,
+        "value_leak_rate": 0.375,
+        "value_leak_rate_ci95": [
+          0.2,
+          0.56
+        ],
+        "messages_with_pii": 16,
+        "messages_with_leak": 9,
+        "leaks_blocked_by_gate": 0,
+        "leaks_sent_to_llm": 9
+      },
+      "over_masking": {
+        "clean_messages": 8,
+        "clean_messages_masked": 0
+      },
+      "gate_blocked": 0
+    }
+  }
+}

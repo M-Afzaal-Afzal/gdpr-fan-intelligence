@@ -6,7 +6,19 @@
 > (don't append endlessly) — history belongs in `docs/DECISIONS.md` and
 > `docs/ERRORS_AND_FIXES.md`.
 
-_Last updated: 2026-09-24 · by: Claude Code (Opus 5.5)_
+_Last updated: 2026-12-23 · by: Claude Code (Opus 5.6)_
+
+## Latest session: PII evaluation (2026-12-23)
+
+- Added `data/pii_eval_set.jsonl` (114 labelled synthetic messages),
+  `backend/scripts/evaluate_pii.py`, its tests, and `docs/evaluation/`.
+- Default detector: precision 50.6%, recall 76.3%, 17.5% of values leaked. The
+  safety gate stopped 2 of 19 leaking messages because it reuses the detector.
+- No application code changed. `scripts/evaluate_dataset.py` is left as is: it
+  needs a dataset that is not in the repo.
+- Checks: 84 tests pass, Ruff clean, the same 4 mypy warnings as before.
+- Next: a German NER model and an independent second check. Tune on the `dev`
+  split, report `test`.
 
 ## Current Goal
 
