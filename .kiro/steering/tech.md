@@ -7,7 +7,7 @@ inclusion: always
 ## Stack
 
 - **Backend:** Python 3.12, FastAPI, Pydantic v2, SQLAlchemy 2.0, Alembic,
-  psycopg v3, Microsoft Presidio (+ spaCy `en_core_web_sm`).
+  psycopg v3, Microsoft Presidio (+ spaCy `en_core_web_sm` and `de_core_news_md`).
 - **Frontend:** Next.js 15 (App Router), React 19, TypeScript, Tailwind CSS v4,
   shadcn-style UI, Zod.
 - **Database:** PostgreSQL 16. **Orchestration:** Docker Compose.
@@ -21,7 +21,8 @@ inclusion: always
 
 - Backend: `uv sync`, `uv run uvicorn app.main:app --reload`, `uv run pytest`,
   `uv run ruff check .`, `uv run ruff format .`, `uv run mypy app`,
-  `uv run alembic upgrade head`, `uv run python -m spacy download en_core_web_sm`.
+  `uv run alembic upgrade head`, `uv run python -m spacy download en_core_web_sm`,
+  `uv run python -m spacy download de_core_news_md`.
 - Frontend: `pnpm install`, `pnpm dev`, `pnpm build`, `pnpm lint`,
   `pnpm type-check`, `pnpm format`.
 - Docker: `docker compose up --build` (root); `docker compose up -d postgres`.

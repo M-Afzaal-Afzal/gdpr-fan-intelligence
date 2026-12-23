@@ -21,8 +21,9 @@ COPY pyproject.toml ./
 # Lock file is regenerated on first build if missing
 RUN uv sync --no-dev --frozen || uv sync --no-dev
 
-# Download spaCy English model used by Presidio
-RUN uv run python -m spacy download en_core_web_sm
+# Download the spaCy models used by Presidio (English and German)
+RUN uv run python -m spacy download en_core_web_sm \
+    && uv run python -m spacy download de_core_news_md
 
 COPY app ./app
 COPY migrations ./migrations

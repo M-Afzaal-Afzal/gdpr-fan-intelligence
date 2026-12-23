@@ -17,7 +17,7 @@ Full detail: `docs/PROJECT_CONTEXT.md`. Architecture: `docs/architecture.md`.
 ## Tech stack
 
 - **Backend:** Python 3.12, FastAPI, Pydantic v2, SQLAlchemy 2.0, Alembic,
-  psycopg v3, Microsoft Presidio (+ spaCy `en_core_web_sm`). Managed by **uv**.
+  psycopg v3, Microsoft Presidio (+ spaCy `en_core_web_sm` and `de_core_news_md`). Managed by **uv**.
   Lint/format: **Ruff**. Types: **mypy**. Tests: **pytest**.
 - **Frontend:** Next.js 15 (App Router), React 19, TypeScript, Tailwind CSS v4,
   shadcn-style UI. Managed by **pnpm** (pinned `pnpm@9.15.4`). Lint: ESLint
@@ -62,6 +62,7 @@ Backend — run from `backend/`:
 | Typecheck   | `uv run mypy app` |
 | Migrate     | `uv run alembic upgrade head` |
 | NLP model   | `uv run python -m spacy download en_core_web_sm` |
+| NLP model DE| `uv run python -m spacy download de_core_news_md` |
 
 Frontend — run from `frontend/`:
 

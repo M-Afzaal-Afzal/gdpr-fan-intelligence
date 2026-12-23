@@ -37,7 +37,7 @@ workspace as `privacy_first_fan_intelligence_prd.md`.
 ## Tech stack
 
 - **Backend:** Python 3.12, FastAPI, Pydantic v2, SQLAlchemy 2.0, Alembic,
-  psycopg v3, Microsoft Presidio (+ spaCy `en_core_web_sm`). Tooling: uv, Ruff,
+  psycopg v3, Microsoft Presidio (+ spaCy `en_core_web_sm` and `de_core_news_md`). Tooling: uv, Ruff,
   mypy, pytest.
 - **Frontend:** Next.js 15 (App Router), React 19, TypeScript, Tailwind CSS v4,
   shadcn-style UI, Zod. Tooling: pnpm (`pnpm@9.15.4`), ESLint, Prettier.

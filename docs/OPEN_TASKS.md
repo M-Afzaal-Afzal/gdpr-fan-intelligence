@@ -11,7 +11,8 @@ work progresses. Keep it short; detailed status lives in `docs/AI_HANDOFF.md`.
 - [x] Commit `backend/uv.lock`.
 - [ ] (Optional) Wire the OpenAI provider end-to-end and compare vs. stub.
 - [ ] (Optional) Extend address detection via TDD (e.g. "Hauptstraße 12, München").
-- [ ] German NER model, tuned on the `dev` split and reported on `test`.
+- [ ] Address and unprefixed-ID rules (most remaining leaks). `_GERMAN_STREET_RE` never
+      matches "Bahnhofstr. 3": the `\b` after `str\.` fails before a space.
 - [ ] Independent second PII check in the safety gate (today it reuses the detector).
 
 ## In Progress
@@ -20,6 +21,7 @@ work progresses. Keep it short; detailed status lives in `docs/AI_HANDOFF.md`.
 
 ## Done
 
+- [x] German NER model, routed by message language.
 - [x] PII evaluation set + harness (`docs/evaluation/README.md`).
 - [x] Portfolio demo video (3:51, motion graphics + live footage) — on Desktop.
 - [x] Fix corrupted stub fallback line in `llm_service.py`.

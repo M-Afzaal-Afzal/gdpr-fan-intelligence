@@ -15,6 +15,7 @@ repo root (`gdpr-fan-intelligence/`).
 | Format       | `uv run ruff format .` |
 | Typecheck    | `uv run mypy app` |
 | NLP model    | `uv run python -m spacy download en_core_web_sm` |
+| NLP model DE | `uv run python -m spacy download de_core_news_md` |
 
 ### PII evaluation
 

@@ -12,13 +12,16 @@ _Last updated: 2026-12-23 · by: Claude Code (Opus 5.6)_
 
 - Added `data/pii_eval_set.jsonl` (114 labelled synthetic messages),
   `backend/scripts/evaluate_pii.py`, its tests, and `docs/evaluation/`.
-- Default detector: precision 50.6%, recall 76.3%, 17.5% of values leaked. The
-  safety gate stopped 2 of 19 leaking messages because it reuses the detector.
-- No application code changed. `scripts/evaluate_dataset.py` is left as is: it
-  needs a dataset that is not in the repo.
-- Checks: 84 tests pass, Ruff clean, the same 4 mypy warnings as before.
-- Next: a German NER model and an independent second check. Tune on the `dev`
-  split, report `test`.
+- Added German NER (`de_core_news_md`) in `pii_detector.py`, chosen by
+  `detect_language`: German uses it alone, mixed text uses both models.
+- Whole set, before to after: precision 50.6% to 75.2%, recall 76.3% to 79.8%,
+  values leaked 17.5% both times. The safety gate stops 1 of 20 leaking
+  messages because it reuses the detector.
+- `scripts/evaluate_dataset.py` is left as is: it needs a dataset that is not
+  in the repo.
+- Checks: 89 tests pass, Ruff clean, the same 4 mypy warnings as before. The
+  Docker image was not rebuilt.
+- Next: address and unprefixed-ID rules, then an independent second check.
 
 ## Current Goal
 

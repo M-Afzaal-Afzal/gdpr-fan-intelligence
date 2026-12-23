@@ -15,9 +15,11 @@ from __future__ import annotations
 
 import logging
 import re
+from collections.abc import Collection
 from dataclasses import dataclass
 
-from app.schemas import PiiType
+from app.schemas import Language, PiiType
+from app.services.language_service import detect_language
 
 logger = logging.getLogger(__name__)
 
@@ -26,6 +28,7 @@ logger = logging.getLogger(__name__)
 try:
     from presidio_analyzer import AnalyzerEngine  # type: ignore
     from presidio_analyzer.nlp_engine import NlpEngineProvider  # type: ignore
+    from spacy.util import is_package
 
     _PRESIDIO_AVAILABLE = True
 except Exception:  # pragma: no cover
@@ -328,7 +331,17 @@ def _is_in_hard_negative(text: str, start: int, end: int) -> bool:
 # Presidio singleton — lazy load
 # ---------------------------------------------------------------------------
 
+# spaCy model per language. Each one is used only if it is installed.
+_NER_MODELS: dict[str, str] = {
+    "en": "en_core_web_sm",
+    "de": "de_core_news_md",
+}
+
 _analyzer: AnalyzerEngine | None = None
+
+
+def _installed_ner_models() -> dict[str, str]:
+    return {lang: model for lang, model in _NER_MODELS.items() if is_package(model)}
 
 
 def _get_analyzer() -> AnalyzerEngine | None:
@@ -339,18 +352,44 @@ def _get_analyzer() -> AnalyzerEngine | None:
         return None
     if _analyzer is not None:
         return _analyzer
+    models = _installed_ner_models()
+    for lang in _NER_MODELS.keys() - models.keys():
+        logger.warning("spaCy model %s is not installed", _NER_MODELS[lang])
+    if not models:
+        return None
     try:
         provider = NlpEngineProvider(
             nlp_configuration={
                 "nlp_engine_name": "spacy",
-                "models": [{"lang_code": "en", "model_name": "en_core_web_sm"}],
+                "models": [
+                    {"lang_code": lang, "model_name": model} for lang, model in models.items()
+                ],
             }
         )
-        _analyzer = AnalyzerEngine(nlp_engine=provider.create_engine(), supported_languages=["en"])
+        _analyzer = AnalyzerEngine(
+            nlp_engine=provider.create_engine(), supported_languages=list(models)
+        )
     except Exception as exc:  # pragma: no cover
         logger.warning("Presidio unavailable, falling back to regex-only: %s", exc)
         _analyzer = None
     return _analyzer
+
+
+def _ner_languages(text: str, available: Collection[str]) -> list[str]:
+    """Pick the NER models for a message: German text needs the German one.
+
+    If the matching model is not installed we use whatever is, because noisy
+    detection is safer than none.
+    """
+
+    language = detect_language(text)
+    if language == Language.de:
+        wanted = ["de"]
+    elif language == Language.mixed:
+        wanted = ["en", "de"]
+    else:
+        wanted = ["en"]
+    return [lang for lang in wanted if lang in available] or list(available)
 
 
 # ---------------------------------------------------------------------------
@@ -479,11 +518,15 @@ def _presidio_layer(text: str) -> list[PiiSpan]:
         return _city_fallback(text)
 
     try:
-        results = analyzer.analyze(
-            text=text,
-            language="en",
-            entities=["PERSON", "LOCATION", "GPE", "NRP", "ORGANIZATION"],
-        )
+        results = [
+            result
+            for lang in _ner_languages(text, analyzer.supported_languages)
+            for result in analyzer.analyze(
+                text=text,
+                language=lang,
+                entities=["PERSON", "LOCATION", "GPE", "NRP", "ORGANIZATION"],
+            )
+        ]
     except Exception as exc:  # pragma: no cover
         logger.warning("Presidio analyze failed, using fallback: %s", exc)
         return _city_fallback(text)

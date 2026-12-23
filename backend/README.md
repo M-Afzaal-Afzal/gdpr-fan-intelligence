@@ -8,7 +8,7 @@ FastAPI service that runs the full GDPR-safe pipeline:
 
 - Python 3.12, FastAPI, Pydantic v2
 - SQLAlchemy 2.0 + Alembic + psycopg v3
-- Microsoft Presidio Analyzer + Anonymizer + spaCy (`en_core_web_sm`)
+- Microsoft Presidio Analyzer + Anonymizer + spaCy (`en_core_web_sm`, `de_core_news_md`)
 - Ruff + pytest + mypy
 - `uv` for dependency / project management
 
@@ -27,6 +27,7 @@ uv run alembic upgrade head
 
 # Download the spaCy model used by Presidio (one-time)
 uv run python -m spacy download en_core_web_sm
+uv run python -m spacy download de_core_news_md
 
 # Start the API
 uv run uvicorn app.main:app --reload

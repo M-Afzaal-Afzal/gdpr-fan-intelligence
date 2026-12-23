@@ -12,6 +12,17 @@ Newest first. Use the format below for every new entry.
 
 ---
 
+## 2026-12-23 — German NER model, routed by message language
+- **Decision:** German messages use `de_core_news_md`, mixed ones use both
+  models, everything else uses `en_core_web_sm`.
+- **Reason:** the English model tagged ordinary German words as names. On the
+  `test` split precision rose from 55.3% to 72.1%.
+- **Alternatives considered:** `de_core_news_sm` (dev precision 72.3% against
+  78.3%); one model for mixed text (same leaks on `dev`, scores within noise) —
+  both models kept, as the safer choice for privacy.
+- **Impact:** `pii_detector.py`, Dockerfile. If the German model is missing, the
+  English one is used and a warning is logged.
+
 ## 2026-05-21 — Cross-AI handoff system with one canonical source
 - **Decision:** `AGENTS.md` + `docs/*` are the canonical instructions; each tool
   (Kiro, Cursor, Claude, Antigravity, Codex) gets a thin wrapper pointing here.

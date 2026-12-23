@@ -353,9 +353,13 @@ def main() -> int:
 
     if args.no_ner:
         pii_detector._get_analyzer = lambda: None
-    elif pii_detector._get_analyzer() is None:
-        # The detector falls back to rules silently, which would mislabel the scores.
-        print("Presidio or its spaCy model is missing. Install it, or pass --no-ner.")
+    elif (
+        pii_detector._get_analyzer() is None
+        or pii_detector._installed_ner_models().keys() != pii_detector._NER_MODELS.keys()
+    ):
+        # The detector degrades without its models, which would mislabel the scores.
+        models = ", ".join(pii_detector._NER_MODELS.values())
+        print(f"Presidio or a spaCy model is missing (needs {models}). See docs/COMMANDS.md.")
         return 1
 
     examples = [e for e in load_examples(args.dataset) if args.split in ("all", e.split)]

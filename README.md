@@ -7,7 +7,7 @@
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white)
 ![Next.js](https://img.shields.io/badge/Next.js-15-000000?logo=nextdotjs&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-16-4169E1?logo=postgresql&logoColor=white)
-![Tests](https://img.shields.io/badge/tests-84%20passing-2ea44f)
+![Tests](https://img.shields.io/badge/tests-89%20passing-2ea44f)
 
 Built for the **Raumdeuter AI Hackathon (2026)** challenge. · **[Live demo](https://fan-pulse-guard.vercel.app)** · [Pitch deck (PDF)](pitch/Raumdeuter-Pitch.pdf) · [Product requirements](docs/PRD.md)
 
@@ -95,11 +95,12 @@ uv sync
 cp .env.example .env
 docker compose up -d postgres                    # from repo root
 uv run alembic upgrade head
-uv run python -m spacy download en_core_web_sm   # enables full NAME/CITY NER
+uv run python -m spacy download en_core_web_sm   # NAME/CITY NER for English
+uv run python -m spacy download de_core_news_md  # NAME/CITY NER for German
 uv run uvicorn app.main:app --reload
 ```
 
-> Without the spaCy model, the pipeline still masks structured PII (emails, phones, IDs,
+> Without the spaCy models, the pipeline still masks structured PII (emails, phones, IDs,
 > handles), cities from a built-in list, and names found by a self-introduction heuristic.
 
 ### Frontend
@@ -141,9 +142,11 @@ PII detection is measured on 114 labelled synthetic messages (English, German, m
 | Detector | Precision | Recall | Values leaked |
 |---|---|---|---|
 | Rules only | 90.2% | 48.2% | 54.4% |
-| Rules + Presidio NER (default) | 50.6% | 76.3% | 17.5% |
+| Rules + English NER (hackathon version) | 50.6% | 76.3% | 17.5% |
+| Rules + English and German NER (current) | 75.2% | 79.8% | 17.5% |
 
-German is the weak spot, because the NER model is English only. Method, limits and full results:
+The German model removed most false alarms but did not lower the leak rate. What still leaks is mainly
+addresses and IDs without a known prefix. Method, limits and full results:
 [`docs/evaluation`](docs/evaluation/README.md).
 
 ```bash
@@ -155,7 +158,7 @@ cd backend && uv run python scripts/evaluate_pii.py
 ```bash
 # Backend
 cd backend
-uv run pytest                 # 84 tests, including the PII leak tests
+uv run pytest                 # 89 tests, including the PII leak tests
 uv run ruff check . && uv run mypy app
 
 # Frontend
@@ -186,7 +189,7 @@ and [`docs/DECISIONS.md`](docs/DECISIONS.md) record where work stands and why.
 ## Roadmap
 
 - Batch CSV upload reusing the single-message pipeline
-- Stronger German NER (`de_core_news` spaCy model), measured against the evaluation set
+- Better address and unprefixed-ID rules, measured against the evaluation set
 - A second PII check that does not reuse the first detector
 - AuthN/AuthZ, rate limiting and an audit-log dashboard for production
 
